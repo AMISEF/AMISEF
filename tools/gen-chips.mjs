@@ -83,7 +83,7 @@ const write = (name, svg) => writeFileSync(join(out, name), svg.trim() + '\n');
 /* ---------- stack.svg: three columns of chips ---------- */
 {
   const groups = [
-    { title: 'LANGUAGES', color: '#22d3ee', items: ['Rust', 'Python', 'TypeScript', 'JavaScript', 'C / C++', 'Java', 'Shell'] },
+    { title: 'LANGUAGES', color: '#22d3ee', items: ['Rust', 'Python'] },
     { title: 'TELECOM + SECURITY', color: '#34d399', items: ['5G Core', '3GPP Rel-17', 'Open5GS', 'NAS · NGAP', 'PFCP · GTP-U', '5G AKA · Milenage', 'Post-quantum crypto', 'mTLS · TLS 1.3'] },
     { title: 'AI + PLATFORMS', color: '#a78bfa', items: ['AI agents', 'LLM workflows', 'React', 'Node.js', 'FastAPI', 'Caddy', 'Docker', 'Linux'] },
   ];

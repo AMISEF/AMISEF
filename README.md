@@ -50,7 +50,7 @@ A memory-safe 5G core ported from Open5GS, covering NRF, NAS, PFCP, GTP-U, Milen
 
 ### 📈 [AMISEF Trading Terminal](https://github.com/AMISEF/Trading-Bot)
 
-`TypeScript` · `React` · `Python`
+`Python` · `AI analysis` · `Risk controls`
 
 A controlled crypto trading terminal with AI-assisted analysis. Spot orders need explicit human confirmation, credentials are encrypted at rest, and the futures autopilot stays in paper mode until it is deliberately authorised. It is a tool, not investment advice.
 
@@ -60,7 +60,7 @@ A controlled crypto trading terminal with AI-assisted analysis. Spot orders need
 
 ## Tech stack
 
-<img src="assets/stack.svg" alt="Tech stack. Languages: Rust, Python, TypeScript, JavaScript, C and C++, Java, Shell. Telecom and security: 5G core, 3GPP Rel-17, Open5GS, NAS and NGAP, PFCP and GTP-U, 5G AKA and Milenage, post-quantum cryptography, mTLS and TLS 1.3. AI and platforms: AI agents, LLM workflows, React, Node.js, FastAPI, Caddy, Docker, Linux." width="100%"/>
+<img src="assets/stack.svg" alt="Tech stack. Languages: Rust and Python. Telecom and security: 5G core, 3GPP Rel-17, Open5GS, NAS and NGAP, PFCP and GTP-U, 5G AKA and Milenage, post-quantum cryptography, mTLS and TLS 1.3. AI and platforms: AI agents, LLM workflows, React, Node.js, FastAPI, Caddy, Docker, Linux." width="100%"/>
 
 ## Get in touch
 
