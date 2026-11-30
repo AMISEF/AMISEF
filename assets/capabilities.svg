@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t">
+  <title id="t">What I build: 5G core in Rust, post-quantum 5G security, secure national telecom infrastructure, AI agents and workflows</title>
+  <defs>
+    <linearGradient id="c1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <linearGradient id="c2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+    <linearGradient id="c3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="c4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <radialGradient id="wash1" cx="0" cy="0" r="1"><stop offset="0" stop-color="#22d3ee" stop-opacity=".14"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="wash2" cx="0" cy="0" r="1"><stop offset="0" stop-color="#fbbf24" stop-opacity=".12"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+    <radialGradient id="wash3" cx="0" cy="0" r="1"><stop offset="0" stop-color="#34d399" stop-opacity=".12"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+    <radialGradient id="wash4" cx="0" cy="0" r="1"><stop offset="0" stop-color="#a78bfa" stop-opacity=".14"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <clipPath id="k1"><rect x="8" y="8" width="584" height="236" rx="20"/></clipPath><clipPath id="k2"><rect x="608" y="8" width="584" height="236" rx="20"/></clipPath><clipPath id="k3"><rect x="8" y="260" width="584" height="236" rx="20"/></clipPath><clipPath id="k4"><rect x="608" y="260" width="584" height="236" rx="20"/></clipPath>
+    <style>
+      .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+      .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+      .card{fill:#0a1222;stroke:#1d2a44;stroke-width:1.5}
+      .k{font-size:12px;letter-spacing:2px}
+      .h{font-size:23px;font-weight:700;fill:#eef3fb}
+      .p{font-size:15.5px;fill:#9fb3d1}
+      .chip{font-size:11.5px;fill:#c9d6ea;letter-spacing:.6px}
+      .chipbg{fill:#111c33;stroke:#24335a}
+      .rot{transform-box:fill-box;transform-origin:center;animation:rot 14s linear infinite}
+      @keyframes rot{to{transform:rotate(360deg)}}
+      .blink{animation:blink 2.4s ease-in-out infinite}
+      @keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}
+      .draw{stroke-dasharray:150;animation:draw 4s ease-in-out infinite}
+      @keyframes draw{0%{stroke-dashoffset:150}45%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-150}}
+      .flow{stroke-dasharray:3 5;animation:flow 1.4s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-16}}
+      @media (prefers-reduced-motion:reduce){.rot,.blink,.draw,.flow{animation:none}.blink{opacity:1}.draw{stroke-dasharray:none}}
+    </style>
+  </defs>
+
+  <!-- Card 1: 5G core in Rust -->
+  <g class="sans">
+    <rect class="card" x="8" y="8" width="584" height="236" rx="20"/>
+    <ellipse clip-path="url(#k1)" cx="60" cy="60" rx="220" ry="160" fill="url(#wash1)"/>
+    <g transform="translate(66 72)">
+      <rect x="-38" y="-38" width="76" height="76" rx="20" fill="#0d1a2e" stroke="url(#c1)" stroke-width="1.5"/>
+      <circle class="rot" r="27" fill="none" stroke="#22d3ee" stroke-opacity=".7" stroke-width="1.4" stroke-dasharray="4 5"/>
+      <path d="M18 0L9 15.6L-9 15.6L-18 0L-9 -15.6L9 -15.6Z" fill="#0b2236" stroke="#22d3ee" stroke-width="1.8"/>
+      <text class="mono" y="5" font-size="13" font-weight="700" fill="#67e8f9" text-anchor="middle">5G</text>
+    </g>
+    <text class="k mono" x="130" y="54" fill="#67e8f9">01 · CORE NETWORK</text>
+    <text class="h" x="130" y="88">5G core, rebuilt in Rust</text>
+    <text class="p" x="40" y="146">A memory-safe 5G core ported from Open5GS: NRF, NAS, PFCP,</text>
+    <text class="p" x="40" y="170">GTP-U, Milenage and 5G AKA. No unsafe code, and every</text>
+    <text class="p" x="40" y="194">decoder treats network input as hostile.</text>
+    <g class="mono">
+      <rect class="chipbg" x="40" y="208" width="56" height="24" rx="12"/><text class="chip" x="68" y="224" text-anchor="middle">Rust</text>
+      <rect class="chipbg" x="104" y="208" width="104" height="24" rx="12"/><text class="chip" x="156" y="224" text-anchor="middle">3GPP Rel-17</text>
+      <rect class="chipbg" x="216" y="208" width="82" height="24" rx="12"/><text class="chip" x="257" y="224" text-anchor="middle">Open5GS</text>
+    </g>
+  </g>
+
+  <!-- Card 2: post-quantum -->
+  <g class="sans">
+    <rect class="card" x="608" y="8" width="584" height="236" rx="20"/>
+    <ellipse clip-path="url(#k2)" cx="660" cy="60" rx="220" ry="160" fill="url(#wash2)"/>
+    <g transform="translate(666 72)">
+      <rect x="-38" y="-38" width="76" height="76" rx="20" fill="#1a1508" stroke="url(#c2)" stroke-width="1.5"/>
+      <g stroke="#fbbf24" stroke-opacity=".35" stroke-width="1">
+        <path d="M-20 -20L0 -14L20 -20M-20 0L0 6L20 0M-20 20L0 26L20 20M-20 -20V20M0 -14V26M20 -20V20"/>
+      </g>
+      <g fill="#fbbf24">
+        <circle class="blink" cx="-20" cy="-20" r="2.6"/><circle class="blink" cx="0" cy="-14" r="2.6" style="animation-delay:.3s"/><circle class="blink" cx="20" cy="-20" r="2.6" style="animation-delay:.6s"/>
+        <circle class="blink" cx="-20" cy="0" r="2.6" style="animation-delay:.9s"/><circle class="blink" cx="20" cy="0" r="2.6" style="animation-delay:1.5s"/>
+        <circle class="blink" cx="-20" cy="20" r="2.6" style="animation-delay:1.8s"/><circle class="blink" cx="0" cy="26" r="2.6" style="animation-delay:2.1s"/><circle class="blink" cx="20" cy="20" r="2.6" style="animation-delay:.45s"/>
+      </g>
+      <rect x="-8" y="0" width="16" height="12" rx="3" fill="#1a1508" stroke="#fcd34d" stroke-width="1.8"/>
+      <path d="M-4.5 0V-4.5a4.5 4.5 0 0 1 9 0V0" fill="none" stroke="#fcd34d" stroke-width="1.8"/>
+    </g>
+    <text class="k mono" x="730" y="54" fill="#fcd34d">02 · CRYPTOGRAPHY</text>
+    <text class="h" x="730" y="88">Post-quantum 5G security</text>
+    <text class="p" x="640" y="146">Quantum-resistant key exchange and signatures for core</text>
+    <text class="p" x="640" y="170">links and subscriber authentication, so today's 5G traffic</text>
+    <text class="p" x="640" y="194">stays private when large quantum computers arrive.</text>
+    <g class="mono">
+      <rect class="chipbg" x="640" y="208" width="54" height="24" rx="12"/><text class="chip" x="667" y="224" text-anchor="middle">PQC</text>
+      <rect class="chipbg" x="702" y="208" width="70" height="24" rx="12"/><text class="chip" x="737" y="224" text-anchor="middle">5G AKA</text>
+      <rect class="chipbg" x="780" y="208" width="76" height="24" rx="12"/><text class="chip" x="818" y="224" text-anchor="middle">TLS 1.3</text>
+    </g>
+  </g>
+
+  <!-- Card 3: infrastructure -->
+  <g class="sans">
+    <rect class="card" x="8" y="260" width="584" height="236" rx="20"/>
+    <ellipse clip-path="url(#k3)" cx="60" cy="312" rx="220" ry="160" fill="url(#wash3)"/>
+    <g transform="translate(66 324)">
+      <rect x="-38" y="-38" width="76" height="76" rx="20" fill="#08201a" stroke="url(#c3)" stroke-width="1.5"/>
+      <path class="draw" d="M0 -24L20 -16V0C20 13 11 21 0 26C-11 21 -20 13 -20 0V-16Z" fill="none" stroke="#34d399" stroke-width="2" stroke-linejoin="round"/>
+      <g stroke="#6ee7b7" stroke-width="1.2" fill="none" opacity=".8"><path d="M-8 -6L8 -6L0 9Z"/></g>
+      <g fill="#6ee7b7"><circle cx="-8" cy="-6" r="2.6"/><circle cx="8" cy="-6" r="2.6"/><circle cx="0" cy="9" r="2.6"/></g>
+    </g>
+    <text class="k mono" x="130" y="306" fill="#6ee7b7">03 · INFRASTRUCTURE</text>
+    <text class="h" x="130" y="340">Secure telecom infrastructure</text>
+    <text class="p" x="40" y="398">Platforms, architecture and secure foundations for telecom</text>
+    <text class="p" x="40" y="422">network security across Iran, built with the Telecommunication</text>
+    <text class="p" x="40" y="446">Infrastructure Company (TIC) and the Ministry of ICT.</text>
+    <g class="mono">
+      <rect class="chipbg" x="40" y="460" width="104" height="24" rx="12"/><text class="chip" x="92" y="476" text-anchor="middle">Architecture</text>
+      <rect class="chipbg" x="152" y="460" width="86" height="24" rx="12"/><text class="chip" x="195" y="476" text-anchor="middle">Platforms</text>
+      <rect class="chipbg" x="246" y="460" width="88" height="24" rx="12"/><text class="chip" x="290" y="476" text-anchor="middle">Hardening</text>
+    </g>
+  </g>
+
+  <!-- Card 4: AI agents -->
+  <g class="sans">
+    <rect class="card" x="608" y="260" width="584" height="236" rx="20"/>
+    <ellipse clip-path="url(#k4)" cx="660" cy="312" rx="220" ry="160" fill="url(#wash4)"/>
+    <g transform="translate(666 324)">
+      <rect x="-38" y="-38" width="76" height="76" rx="20" fill="#150f2a" stroke="url(#c4)" stroke-width="1.5"/>
+      <g stroke="#c4b5fd" stroke-width="1.5" fill="none">
+        <path class="flow" d="M0 0L-18 -16"/><path class="flow" d="M0 0L19 -14"/><path class="flow" d="M0 0L0 22"/>
+      </g>
+      <circle r="8" fill="#1d1640" stroke="#a78bfa" stroke-width="2"/>
+      <circle class="blink" r="3" fill="#e9d5ff"/>
+      <g fill="#a78bfa"><circle cx="-18" cy="-16" r="4"/><circle cx="19" cy="-14" r="4"/><circle cx="0" cy="22" r="4"/></g>
+    </g>
+    <text class="k mono" x="730" y="306" fill="#c4b5fd">04 · AI AGENTS</text>
+    <text class="h" x="730" y="340">AI agents and workflows</text>
+    <text class="p" x="640" y="398">Agents that monitor, control and defend 5G networks, and</text>
+    <text class="p" x="640" y="422">AI-driven platforms for crypto trading, each one bound by</text>
+    <text class="p" x="640" y="446">strict risk limits and human approval.</text>
+    <g class="mono">
+      <rect class="chipbg" x="640" y="460" width="70" height="24" rx="12"/><text class="chip" x="675" y="476" text-anchor="middle">5G ops</text>
+      <rect class="chipbg" x="718" y="460" width="104" height="24" rx="12"/><text class="chip" x="770" y="476" text-anchor="middle">Threat defense</text>
+      <rect class="chipbg" x="830" y="460" width="70" height="24" rx="12"/><text class="chip" x="865" y="476" text-anchor="middle">Trading</text>
+    </g>
+  </g>
+</svg>

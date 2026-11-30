@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 610" width="1200" height="610" role="img" aria-labelledby="t d">
+  <title id="t">Inside a secure 5G core</title>
+  <desc id="d">A phone connects through a gNB base station to a 5G core. Core network functions (AMF, SMF, NRF, PCF, NWDAF, AUSF, UDM, SEPP) exchange messages over a service-based bus inside a post-quantum protected boundary. User traffic flows from the gNB through the UPF to the data network. Three AI agents (observer, defender, orchestrator) watch and control the core. An attack from the data network is blocked at the boundary.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#34d399"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r=".9" fill="#7dd3fc" fill-opacity=".1"/></pattern>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".45"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#22d3ee"/></marker>
+    <marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#34d399"/></marker>
+    <style>
+      .sans{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+      .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+      .nf{fill:#0b1426;stroke:#2a3b60;stroke-width:1.4}
+      .nft{font-size:16px;font-weight:700;fill:#eef3fb;text-anchor:middle}
+      .nfs{font-size:11px;fill:#8aa0c0;text-anchor:middle}
+      .lbl{font-size:12px;letter-spacing:2px}
+      .flow{stroke-dasharray:6 8;animation:flow 1.8s linear infinite}
+      .flowS{stroke-dasharray:2 6;animation:flow 2.6s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-56}}
+      .march{stroke-dasharray:10 6;animation:flow 6s linear infinite}
+      .scan{animation:scan 6s ease-in-out infinite alternate}
+      @keyframes scan{from{transform:translateX(0)}to{transform:translateX(900px)}}
+      .blink{animation:blink 2s ease-in-out infinite}
+      @keyframes blink{0%,100%{opacity:.35}50%{opacity:1}}
+      @media (prefers-reduced-motion:reduce){.flow,.flowS,.march,.scan,.blink{animation:none}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="610" rx="22" fill="#060b16"/>
+  <rect width="1200" height="610" rx="22" fill="url(#dots)"/>
+  <rect x=".75" y=".75" width="1198.5" height="608.5" rx="21.5" fill="none" stroke="#1d2a44" stroke-width="1.5"/>
+
+  <!-- ===== AI agent layer ===== -->
+  <g class="sans">
+    <rect x="28" y="24" width="1144" height="100" rx="16" fill="#0f0b22" stroke="#4c3a9c" stroke-width="1.3"/>
+    <g style="clip-path:inset(0 round 16px)">
+      <rect class="scan" x="40" y="26" width="140" height="96" fill="url(#scan)" opacity=".5"/>
+    </g>
+    <text class="lbl mono" x="52" y="54" fill="#c4b5fd">AI AGENTS</text>
+    <text class="mono" x="52" y="78" font-size="11.5" fill="#8b7fc4">watch · decide</text>
+    <text class="mono" x="52" y="96" font-size="11.5" fill="#8b7fc4">act through</text>
+    <text class="mono" x="52" y="112" font-size="11.5" fill="#8b7fc4">audited controls</text>
+
+    <g>
+      <rect x="230" y="46" width="296" height="58" rx="12" fill="#151034" stroke="#6d5ad6" stroke-width="1.2"/>
+      <circle class="blink" cx="252" cy="75" r="5.5" fill="#34d399"/>
+      <text x="272" y="70" font-size="15.5" font-weight="700" fill="#ede9fe">Observer agent</text>
+      <text x="272" y="90" font-size="12" fill="#a89fd8">telemetry and anomaly detection</text>
+    </g>
+    <g>
+      <rect x="546" y="46" width="296" height="58" rx="12" fill="#151034" stroke="#6d5ad6" stroke-width="1.2"/>
+      <circle cx="568" cy="75" r="5.5" fill="#34d399">
+        <animate attributeName="fill" values="#34d399;#34d399;#fb7185;#fb7185;#34d399;#34d399" keyTimes="0;0.55;0.57;0.8;0.84;1" dur="5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="588" y="70" font-size="15.5" font-weight="700" fill="#ede9fe">Defender agent</text>
+      <text x="588" y="90" font-size="12" fill="#a89fd8">threat response, human-approved</text>
+    </g>
+    <g>
+      <rect x="862" y="46" width="296" height="58" rx="12" fill="#151034" stroke="#6d5ad6" stroke-width="1.2"/>
+      <circle class="blink" cx="884" cy="75" r="5.5" fill="#34d399" style="animation-delay:1s"/>
+      <text x="904" y="70" font-size="15.5" font-weight="700" fill="#ede9fe">Orchestrator agent</text>
+      <text x="904" y="90" font-size="12" fill="#a89fd8">network control and slicing policy</text>
+    </g>
+  </g>
+  <!-- agent control links -->
+  <g stroke="#a78bfa" stroke-width="1.5" fill="none" opacity=".85">
+    <path class="flowS" d="M378 104V170"/>
+    <path class="flowS" d="M694 104V170"/>
+    <path class="flowS" d="M1010 104V170"/>
+  </g>
+
+  <!-- ===== PQC boundary + SBI ===== -->
+  <g class="sans">
+    <rect x="232" y="170" width="940" height="236" rx="18" fill="#07111f" stroke="#fbbf24" stroke-opacity=".85" stroke-width="1.6" class="march"/>
+    <rect x="252" y="160" width="400" height="20" fill="#060b16"/>
+    <text class="lbl mono" x="262" y="175" fill="#fcd34d">5G CORE · PQC-PROTECTED SBI</text>
+
+    <!-- bus -->
+    <line x1="256" y1="290" x2="1150" y2="290" stroke="#22d3ee" stroke-opacity=".35" stroke-width="6" stroke-linecap="round"/>
+    <line x1="256" y1="290" x2="1150" y2="290" stroke="#22d3ee" stroke-width="1.6"/>
+
+    <!-- stubs -->
+    <g stroke="#22d3ee" stroke-opacity=".6" stroke-width="1.4">
+      <path d="M330 262V290M500 262V290M670 262V290M840 262V290M1050 262V290"/>
+      <path d="M415 290V318M585 290V318M755 290V318M925 290V318"/>
+    </g>
+
+    <!-- NFs above -->
+    <rect class="nf" x="260" y="205" width="140" height="57" rx="11"/><text class="nft" x="330" y="231">AMF</text><text class="nfs" x="330" y="249">access · mobility</text>
+    <rect class="nf" x="430" y="205" width="140" height="57" rx="11"/><text class="nft" x="500" y="231">SMF</text><text class="nfs" x="500" y="249">sessions</text>
+    <rect class="nf" x="600" y="205" width="140" height="57" rx="11"/><text class="nft" x="670" y="231">NRF</text><text class="nfs" x="670" y="249">service discovery</text>
+    <rect class="nf" x="770" y="205" width="140" height="57" rx="11"/><text class="nft" x="840" y="231">PCF</text><text class="nfs" x="840" y="249">policy</text>
+    <rect x="940" y="205" width="220" height="57" rx="11" fill="#140f2c" stroke="#7c66e0" stroke-width="1.4"/><text class="nft" x="1050" y="231">NWDAF</text><text class="nfs" x="1050" y="249" style="fill:#b8acf0">analytics feeding the agents</text>
+
+    <!-- NFs below -->
+    <rect class="nf" x="345" y="318" width="140" height="57" rx="11"/><text class="nft" x="415" y="344">AUSF</text><text class="nfs" x="415" y="362">5G AKA</text>
+    <rect class="nf" x="515" y="318" width="140" height="57" rx="11"/><text class="nft" x="585" y="344">UDM</text><text class="nfs" x="585" y="362">subscriber data</text>
+    <rect class="nf" x="685" y="318" width="140" height="57" rx="11"/><text class="nft" x="755" y="344">SEPP</text><text class="nfs" x="755" y="362">roaming security edge</text>
+    <rect class="nf" x="855" y="318" width="140" height="57" rx="11"/><text class="nft" x="925" y="344">UDR</text><text class="nfs" x="925" y="362">data repository</text>
+  </g>
+
+  <!-- bus packets -->
+  <g filter="url(#glow)">
+    <circle r="3.4" fill="#67e8f9"><animateMotion dur="4s" repeatCount="indefinite" path="M256 290H1150"/></circle>
+    <circle r="3.4" fill="#67e8f9"><animateMotion dur="4s" begin="1.3s" repeatCount="indefinite" path="M256 290H1150"/></circle>
+    <circle r="3.4" fill="#c4b5fd"><animateMotion dur="5s" begin=".6s" repeatCount="indefinite" path="M1150 290H256"/></circle>
+    <circle r="3.4" fill="#67e8f9"><animateMotion dur="4s" begin="2.6s" repeatCount="indefinite" path="M256 290H1150"/></circle>
+  </g>
+
+  <!-- ===== RAN ===== -->
+  <g class="sans">
+    <rect class="nf" x="28" y="205" width="160" height="57" rx="11"/>
+    <g transform="translate(56 233)" fill="none" stroke="#67e8f9" stroke-width="1.6"><rect x="-8" y="-14" width="16" height="28" rx="3"/><path d="M-3 9H3"/></g>
+    <text x="118" y="231" font-size="16" font-weight="700" fill="#eef3fb" text-anchor="middle" class="sans">UE</text>
+    <text x="118" y="249" class="sans" font-size="11" fill="#8aa0c0" text-anchor="middle">subscriber device</text>
+
+    <rect class="nf" x="28" y="318" width="160" height="57" rx="11"/>
+    <g transform="translate(56 346)" fill="none" stroke="#67e8f9" stroke-width="1.6" stroke-linecap="round"><path d="M0 -4V14M-6 14L0 -4L6 14"/><path d="M-8 -10a11 11 0 0 1 16 0M-12 -14a17 17 0 0 1 24 0" opacity=".8"/></g>
+    <text x="118" y="344" class="sans" font-size="16" font-weight="700" fill="#eef3fb" text-anchor="middle">gNB</text>
+    <text x="118" y="362" class="sans" font-size="11" fill="#8aa0c0" text-anchor="middle">5G base station</text>
+  </g>
+  <g fill="none" stroke-width="1.8">
+    <path class="flow" d="M108 262V316" stroke="#22d3ee" marker-end="url(#a1)"/>
+    <path class="flow" d="M188 340H212V233H258" stroke="#22d3ee" marker-end="url(#a1)"/>
+  </g>
+  <text class="mono" x="198" y="226" font-size="11" fill="#67e8f9" text-anchor="middle">N2</text>
+
+  <!-- ===== user plane ===== -->
+  <g class="sans">
+    <text class="lbl mono" x="262" y="438" fill="#6ee7b7">USER PLANE</text>
+    <rect class="nf" x="260" y="452" width="160" height="62" rx="11" style="stroke:#2f6b55"/><text class="nft" x="340" y="479">UPF</text><text class="nfs" x="340" y="499">PFCP · GTP-U</text>
+    <rect class="nf" x="1000" y="452" width="160" height="62" rx="11"/><text class="nft" x="1080" y="479">Data network</text><text class="nfs" x="1080" y="499">internet · services</text>
+  </g>
+  <g fill="none" stroke="#34d399" stroke-width="1.8">
+    <path class="flow" d="M108 375V483H258" marker-end="url(#a2)"/>
+    <path class="flow" d="M420 483H998" marker-end="url(#a2)"/>
+    <path class="flowS" d="M500 375V452" opacity=".7"/>
+  </g>
+  <text class="mono" x="180" y="476" font-size="11" fill="#6ee7b7" text-anchor="middle">N3</text>
+  <text class="mono" x="520" y="420" font-size="11" fill="#6ee7b7">N4</text>
+  <text class="mono" x="560" y="476" font-size="11" fill="#6ee7b7">N6</text>
+  <g filter="url(#glow)">
+    <circle r="3.4" fill="#6ee7b7"><animateMotion dur="3.2s" repeatCount="indefinite" path="M420 483H998"/></circle>
+    <circle r="3.4" fill="#6ee7b7"><animateMotion dur="3.2s" begin="1.6s" repeatCount="indefinite" path="M998 483H420"/></circle>
+  </g>
+
+  <!-- ===== attack blocked at the boundary ===== -->
+  <g>
+    <circle r="5" fill="#fb7185" filter="url(#glow)" opacity="0">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M1080 452V420L1080 408" keyPoints="0;1;1" keyTimes="0;0.55;1" calcMode="linear"/>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.56;0.64;1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1080" cy="408" r="4" fill="none" stroke="#fb7185" stroke-width="2" opacity="0">
+      <animate attributeName="r" values="4;4;30;30" keyTimes="0;0.55;0.76;1" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.55;0.57;0.8;1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <text class="mono" x="1098" y="438" font-size="11" fill="#fda4af" letter-spacing="1.2" opacity="0">BLOCKED<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.56;0.6;0.84;0.92;1" dur="5s" repeatCount="indefinite"/></text>
+  </g>
+
+  <!-- ===== legend ===== -->
+  <g class="mono" font-size="12" fill="#9fb3d1">
+    <circle cx="40" cy="576" r="5" fill="#22d3ee"/><text x="52" y="580">signalling</text>
+    <circle cx="160" cy="576" r="5" fill="#34d399"/><text x="172" y="580">user data</text>
+    <rect x="270" y="570" width="22" height="12" rx="3" fill="none" stroke="#fbbf24" stroke-dasharray="4 2"/><text x="300" y="580">post-quantum boundary</text>
+    <circle cx="490" cy="576" r="5" fill="#a78bfa"/><text x="502" y="580">AI agent control</text>
+    <circle cx="650" cy="576" r="5" fill="#fb7185"/><text x="662" y="580">blocked threat</text>
+    <text x="1160" y="580" text-anchor="end" fill="#5d7194">simplified reference view</text>
+  </g>
+</svg>
