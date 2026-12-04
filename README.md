@@ -48,11 +48,11 @@ A memory-safe 5G core ported from Open5GS, covering NRF, NAS, PFCP, GTP-U, Milen
 </td>
 <td width="50%" valign="top">
 
-### 📈 [AMISEF Trading Terminal](https://github.com/AMISEF/Trading-Bot)
+### 🔐 [Safe Massage](https://github.com/AMISEF/Safe-Massage)
 
-`Python` · `AI analysis` · `Risk controls`
+`Go` · `ML-KEM-768` · `ML-DSA-65` · `Apache-2.0`
 
-A controlled crypto trading terminal with AI-assisted analysis. Spot orders need explicit human confirmation, credentials are encrypted at rest, and the futures autopilot stays in paper mode until it is deliberately authorised. It is a tool, not investment advice.
+A hybrid post-quantum messaging protocol with a web messenger on top. Sessions start with X25519 + ML-KEM-768 key exchange signed by Ed25519 + ML-DSA-65, then run a Double Ratchet for forward secrecy. The browser runs the same Go engine as WebAssembly, so keys and decryption never leave the device and the server only relays ciphertext.
 
 </td>
 </tr>
